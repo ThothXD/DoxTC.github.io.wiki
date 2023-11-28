@@ -1,2 +1,2 @@
-Bienvenido a la wiki de DoxTC esta destinada a aclaraciones sobre nuestras politicas asi como una descripcion a mayor escala de nuestra empresa y sus actividades
+Bienvenido a la wiki de DoxTC esta destinada a aclaraciones sobre nuestras politicas asi como una descripcion a mayor escala de nuestra empresa y sus actividades por el momento nuestra pagina esta resiviendo algunas actualizaciones asi que agradecemos su paciencia con nuestros tecnicos, estos cambios son realizados para una mayor comodidad de todo aquel que nos visite
 ![Logo-1](https://github.com/ThothXD/DoxTC.github.io/assets/152230812/048c27fc-ee5e-4924-847e-8a8c7f1937d5)
