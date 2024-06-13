@@ -1,1 +1,0 @@
-DoxTC tambien es una gran provedora de productos, contamos con un catalogo de productos bastante extenso para nuestro poco tiempo dentro de la contienda de las empresas Tecnologicas, aqui hay algunos ejemplos de nuestros productos.
