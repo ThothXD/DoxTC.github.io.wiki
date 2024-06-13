@@ -1,0 +1,5 @@
+En DoxTC tambien nos preocupa el estado de tu equipo asi como el futuro de nuestros clientes, por lo que ofrecemos servicios de soporte tecnico a distancia, ¿Que implica esto?; cualquier falla que usted tenga puede ser resuelta por un tecnico por via internet, telefonica o la que sea necesaria, para esto hacemos uso de una app llamada TeamViewer que nos permite desempeñar nuestras actividades, sabemos la variedad de fallas que existen en equipos computacionales, por lo que damos todo para poder atenderle de la mejor manera, ¿Cual seria un ejemplo de las fallas que podemos resolver a distancia?; bueno, puede ir desde: "Falla al detectar dispositivos externos (USB o impresoras)", "Falla al detectar la red wi-fi", "Falla de drivers desactualizados", "Etc.".
+
+Estamos seguros de que esta y mas fallas es posibles resolverla con uno de nuestros operadores, asi que, a continuacion, le dejamos posibles numeros a los que puede llamar en caso de necesitar de un soporte a Distancia
+
++52 1 55 1428 2678, +52 1 56 2479 0943 y +52 1 56 1892 2218, estos numeros son numeros de operadores de confianza de DoxTC que estaran encantados de atenderles 
