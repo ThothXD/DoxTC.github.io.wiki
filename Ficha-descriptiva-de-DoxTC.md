@@ -2,7 +2,7 @@ Nombre de la empresa: DoxTC
 
 Tipo de sociedad: Comandita por acciones
 
-Capital inicial: $5000
+Capital inicial: $50,000
 
 Misión: Resolver las fallas que los clientes necesiten
 
@@ -12,7 +12,7 @@ Fecha de inicio de Operaciones: 06/02/2024
 
 Fecha de Fundación: 20/8/2023
 
-Ubicación geográfica del proyecto: 
+Ubicación geográfica del proyecto: https://maps.app.goo.gl/kPKHshRLaVKpisex7
 
 Equipo Gerencial: Dominguez Ovando Esteban, Mejia Garcia Matilda Catalina, Negrete Hernandez Javier.
 
